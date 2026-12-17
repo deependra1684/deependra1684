@@ -1,6 +1,6 @@
 # Hi, I'm Deependra Yadav 👋
 
-### Aspiring Data Scientist | Machine Learning | Generative AI | Agentic AI
+### Aspiring Data Scientist | Machine Learning | Generative AI | RAG | Agentic AI | Python & SQL
 
 I'm passionate about Data Science, Machine Learning, and Generative AI. I enjoy exploring data, building predictive models, and developing intelligent AI applications.
 
