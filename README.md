@@ -1,71 +1,110 @@
-# Hi, I'm Deependra Yadav 
+# Hi, I'm Deependra Yadav 👋
 
-### Aspiring Data Scientist
+### Aspiring Data Scientist | Machine Learning | Generative AI | Agentic AI
 
-I am currently learning and building practical projects in **Data Science and Machine Learning**.
+I'm passionate about Data Science, Machine Learning, and Generative AI. I enjoy exploring data, building predictive models, and developing intelligent AI applications.
 
-I enjoy working with data, exploring patterns, building machine learning models, and improving my understanding through hands-on projects.
+I believe in continuous learning through practical projects and hands-on implementation.
 
 ---
 
-## Skills
+## 🛠️ Technical Skills
 
 ### Programming & Data Analysis
-- Python
-- SQL
-- Pandas
-- NumPy
-- Matplotlib
+- Python, SQL
+- Pandas, NumPy
+- Matplotlib, Seaborn
 
 ### Machine Learning
-- Data Preprocessing
+- Data Preprocessing, Exploratory Data Analysis (EDA)
 - Feature Engineering
-- Classification & Regression
-- Model Evaluation
+- Classification and Regression
+- Model Evaluation and Cross-Validation
 - Hyperparameter Tuning
-- Ensemble Learning
-- Scikit-learn
-- XGBoost
+- Scikit-learn, XGBoost
 
-### Database
+### Generative AI & LLM
+- Generative AI and Large Language Models (LLMs)
+- LangChain and Retrieval-Augmented Generation (RAG)
+- Prompt Engineering
+- Gemini API and Text Embeddings
+- Vector Databases and ChromaDB
+
+### Agentic AI
+- AI Agents and Multi-Agent Systems
+- Agent Workflows and Tool Calling
+- Microsoft AutoGen, CrewAI, LangGraph
+
+### Web Application & API Development
+- Streamlit
+- FastAPI
+- REST API Development
+- Uvicorn, Pydantic
+
+### Database & Development Tools
 - PostgreSQL
-
-### Tools
 - Jupyter Notebook
-- Git
-- GitHub
-- Anaconda
+- Git and GitHub
+- Anaconda, VS Code
 
 ---
 
-##  Projects
+## 🚀 Featured Projects
 
-### 1. Loan Approval Prediction
-Machine learning classification project focused on predicting loan approval and handling class imbalance.
+### 1. AI Document Intelligence – RAG Application
 
-**Technologies:** Python, Pandas, Scikit-learn, XGBoost
+A PDF-based question-answering application that uses Retrieval-Augmented Generation (RAG) to provide answers based on uploaded documents.
 
-### 2. Customer Churn Prediction
-Machine learning project focused on understanding customer behavior and predicting customer churn.
+**Key Features:**
+- PDF document upload and text extraction
+- Text splitting and chunking
+- Text embeddings and vector storage
+- Semantic search using ChromaDB
+- Contextual answers using Gemini
+- Source page references
+- Interactive Streamlit interface
+- Answers grounded in uploaded documents
 
-**Technologies:** Python, Pandas, Scikit-learn
+**Tech Stack:** Python, LangChain, Gemini API, ChromaDB, Streamlit
 
-### More projects coming soon...
+🔗 [View Project on GitHub](https://github.com/deependra1684/ai-document-intelligence-rag)
+
+### 2. Loan Approval Prediction
+
+A Machine Learning classification project that predicts loan approval based on applicant information.
+
+**Key Features:**
+- Exploratory Data Analysis (EDA)
+- Data preprocessing and feature engineering
+- Handling imbalanced datasets
+- Model training and evaluation
+- Logistic Regression and XGBoost
+- Model performance comparison
+
+**Tech Stack:** Python, Pandas, NumPy, Scikit-learn, XGBoost
+
+🔗 [View Project on GitHub](https://github.com/deependra1684/loan-approval-prediction)
 
 ---
 
-##  Currently Learning
+## 📚 Currently Exploring
 
 - Advanced Machine Learning
-- Feature Engineering
-- SQL for Data Science
-- PostgreSQL
-- End-to-End Machine Learning Projects
-- Model Deployment
+- Advanced RAG Techniques
+- Agentic AI Applications
+- Multi-Agent Systems
+- LangGraph Workflows
+- FastAPI-based AI Applications
+- End-to-End AI Application Development
 
 ---
 
-## Career Goal
+## 🎯 Career Objective
 
-To start my career as a **Data Scientist** and apply my skills in Python, SQL, Machine Learning, and Data Analysis to real-world problems.
+Seeking an entry-level opportunity as a **Data Scientist or Generative AI Developer**, where I can apply my knowledge of Python, Machine Learning, Generative AI, and AI application development to solve real-world problems.
 
+---
+
+## 🤝 Connect With Me
+
+- GitHub: [deependra1684](https://github.com/deependra1684)
